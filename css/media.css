@@ -1,0 +1,62 @@
+
+@media (max-width: 1400px) {}
+
+@media (max-width: 1200px) {}
+
+@media (max-width: 992px) {
+    .container{
+        grid-template-columns:repeat(2,1fr); 
+        grid-template-rows:auto; 
+        grid-template-areas: 
+        "ch2 ch2"
+        "ch1 ch1"
+        "ch3 ch6"
+        "ch4 ch4"
+        "ch8 ch5"
+        "ch7 ch5"
+        "ch9 ch9"
+        "ch10 ch10";
+        
+    }
+    .container > *{
+        padding: 15px;
+    }
+    .child1{
+        &>*{
+            width: 80%;
+        }
+    }
+   
+}
+
+@media (max-width: 768px) {}
+
+@media (max-width: 576px) {}
+@media (max-width: 480px) {
+    .container{
+        grid-template-columns: 100%; 
+        grid-template-areas: 
+        "ch2"
+        "ch1"
+        "ch3"
+        "ch6"
+        "ch4"
+        "ch8"
+        "ch7"
+        "ch5"
+        "ch9"
+        "ch10";
+        
+    }
+    .container > *{
+        padding: 15px;
+    }
+    .child4{
+        flex-wrap: wrap;
+        &>*{
+            width: 80% !important;
+        }
+    }
+
+}
+
